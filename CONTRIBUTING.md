@@ -13,6 +13,30 @@ Developer workflow for code contributions is as follows:
    workflows change.
 4. Open a merge request or pull request and complete the checklist.
 
+## Optional Agent Skills
+
+Contributors using an assistant that reads `.agents/skills/` can restore the
+pinned skills from the repository root. This setup was tested with
+[APM 0.23.1](https://github.com/microsoft/apm/releases/tag/v0.23.1). Sample setup
+and deployment work independently of APM.
+
+```bash
+apm install --frozen --target agent-skills
+```
+
+Git tracks `apm.yml` and `apm.lock.yaml`. The downloaded packages in
+`apm_modules/` and the installed third-party skill folders are ignored. Use a
+distinct folder name for each repository-authored skill so Git can track it. When
+changing a dependency, review the upstream revision, update its pin in
+`apm.yml`, and run `apm install --target agent-skills` to regenerate the
+lockfile. Review both files together.
+
+APM installs the skills' instructions and references. The Microsoft research
+skills can use a separately configured
+[Microsoft Learn MCP Server](https://learn.microsoft.com/en-us/training/support/mcp)
+or an available `mslearn` CLI. You can also use Microsoft Learn and the official
+SDK references directly.
+
 ## Local Checks
 
 Install and enable the repository's pre-commit hooks:
