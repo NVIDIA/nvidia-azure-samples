@@ -10,6 +10,12 @@ venv/
 .azure/
 *.local.json
 
+# APM package downloads and installed third-party skills
+apm_modules/
+/.agents/skills/nvidia-style-guide/
+/.agents/skills/microsoft-docs/
+/.agents/skills/microsoft-code-reference/
+
 # Editors and operating systems
 .DS_Store
 .idea/

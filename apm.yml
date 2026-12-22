@@ -1,0 +1,17 @@
+name: nvidia-azure-samples
+version: 0.1.0
+description: Optional agent skills for contributing to NVIDIA Azure samples
+targets:
+  - agent-skills
+dependencies:
+  apm:
+    # NemoClaw v1 branch
+    - git: https://github.com/NVIDIA/NemoClaw
+      path: .agents/skills/nvidia-style-guide
+      ref: 083f4a42213e9c9b25bd8649ec6e0bd67b47f457
+    - git: https://github.com/github/awesome-copilot
+      path: skills/microsoft-docs
+      ref: 162f673bfd07588d9b5ae48517b5327cbe93dc54
+    - git: https://github.com/github/awesome-copilot
+      path: skills/microsoft-code-reference
+      ref: 162f673bfd07588d9b5ae48517b5327cbe93dc54

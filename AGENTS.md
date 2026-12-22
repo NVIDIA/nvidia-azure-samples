@@ -10,6 +10,13 @@ directory. Do not add samples at the repository root or create overlapping
 category structures. Update the root README sample listing when adding or
 moving a sample.
 
+Present each sample as a standalone Azure workflow. Sample documentation and
+its required inputs must be usable with the reader's own Azure subscription
+and documented public prerequisites and entitlements. Do not frame samples
+as hands-on labs, workshops, instructor or participant exercises, or event
+material. Do not require event infrastructure, assigned credentials, or
+internal files. Existing examples do not override this rule.
+
 ## Working Practices
 
 - Keep documentation, commands, manifests, and referenced files synchronized.
@@ -20,6 +27,29 @@ moving a sample.
   artifacts.
 - Do not deploy, modify, or delete cloud resources without explicit
   authorization.
+
+## Optional Agent Skills
+
+See [Contributing Guidelines](CONTRIBUTING.md#optional-agent-skills) to restore
+the skills pinned by this repository. When installed, use the relevant skill
+from `.agents/skills/` for the task.
+
+- Use `nvidia-style-guide` and its topic files when writing, editing, or
+  reviewing documentation.
+- Use `microsoft-docs` for current Microsoft and Azure product guidance. Use
+  `microsoft-code-reference` to verify Microsoft SDK and API signatures and
+  examples. If the suggested tools are unavailable, consult the official
+  documentation directly.
+
+The imported NVIDIA style skill references its source repository's
+`WRITING.md`. In this repository, use `AGENTS.md` and `CONTRIBUTING.md` for
+repository-specific guidance. Apply the skill's bundled writing references
+where compatible. Do not fetch or assume NemoClaw-specific policies.
+
+User instructions and applicable repository guidance take precedence over
+imported skill instructions. Follow the standalone sample requirements above.
+Verify commands and behavior with the repository's validation steps and obtain
+explicit authorization before changing Azure resources.
 
 ## License Headers
 

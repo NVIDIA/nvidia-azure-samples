@@ -1,0 +1,77 @@
+lockfile_version: '1'
+generated_at: '2026-12-22T08:09:25.318108+00:00'
+apm_version: 0.23.1
+dependencies:
+- repo_url: NVIDIA/NemoClaw
+  name: NemoClaw
+  host: github.com
+  resolved_commit: 083f4a42213e9c9b25bd8649ec6e0bd67b47f457
+  resolved_ref: 083f4a42213e9c9b25bd8649ec6e0bd67b47f457
+  version: unknown
+  virtual_path: .agents/skills/nvidia-style-guide
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/nvidia-style-guide
+  - .agents/skills/nvidia-style-guide/SKILL.md
+  - .agents/skills/nvidia-style-guide/capitalization.md
+  - .agents/skills/nvidia-style-guide/cli-procedures.md
+  - .agents/skills/nvidia-style-guide/formatting.md
+  - .agents/skills/nvidia-style-guide/names-titles-and-trademarks.md
+  - .agents/skills/nvidia-style-guide/numbers-dates-and-units.md
+  - .agents/skills/nvidia-style-guide/punctuation.md
+  - .agents/skills/nvidia-style-guide/resources.md
+  - .agents/skills/nvidia-style-guide/seo-and-social-media.md
+  - .agents/skills/nvidia-style-guide/technical-content.md
+  - .agents/skills/nvidia-style-guide/technical-documentation.md
+  - .agents/skills/nvidia-style-guide/ui-elements.md
+  - .agents/skills/nvidia-style-guide/voice-and-tone.md
+  - .agents/skills/nvidia-style-guide/word-choice.md
+  - .agents/skills/nvidia-style-guide/writing-with-ai.md
+  deployed_file_hashes:
+    .agents/skills/nvidia-style-guide/SKILL.md: sha256:5187622d1a442fbf64efa771e719dfcfb9a8660152579e60e0e25671c314cf9b
+    .agents/skills/nvidia-style-guide/capitalization.md: sha256:dc62ed64257e5a9080cd3c3c12e5fccac1dbaccf226b089a7c4acf49c4244857
+    .agents/skills/nvidia-style-guide/cli-procedures.md: sha256:19dc3eaf7a4bfbfcf505df7baa6cfc76379323595898bb7cb12089c0ffae1fbd
+    .agents/skills/nvidia-style-guide/formatting.md: sha256:eefe1ed7a7c75732fb73747d61ac1c8add6d046518b057b2c09c83e96383b7d6
+    .agents/skills/nvidia-style-guide/names-titles-and-trademarks.md: sha256:b61d555430129883df5aa833d0f5e6f3039eb0fce1bb70574615071a6cca0c0e
+    .agents/skills/nvidia-style-guide/numbers-dates-and-units.md: sha256:ac028b4e93f38c08d43db92ce71c7dc2c707e051f878727507f48296c86f0c88
+    .agents/skills/nvidia-style-guide/punctuation.md: sha256:fb975d4ecb64dafd8f9aef2b2c44ab22eb00635aa0fd8be154a99228721ec739
+    .agents/skills/nvidia-style-guide/resources.md: sha256:da5652becca620c7fa336c804194035159755ca338b1faa7a4a229bfaed75a73
+    .agents/skills/nvidia-style-guide/seo-and-social-media.md: sha256:64a9aed7a0fd9f43f5360da80521221fa4914669f6d534218c6bd00064d2e206
+    .agents/skills/nvidia-style-guide/technical-content.md: sha256:ccb285c17d78e68871ba6966f6a4b40969b6bd2b803513d34aae1abb572b8b59
+    .agents/skills/nvidia-style-guide/technical-documentation.md: sha256:982783bfb72ef5527c8f798401c261cc258332b1f1609570bc1da252999f4ef8
+    .agents/skills/nvidia-style-guide/ui-elements.md: sha256:30802be7acbf36c8cfe2830ec418bafad6b89a8594a10dac4a003af159f48372
+    .agents/skills/nvidia-style-guide/voice-and-tone.md: sha256:c34fcd5ea1222aa4c9b135199f3d4070f187c207139deabac17969382ca57517
+    .agents/skills/nvidia-style-guide/word-choice.md: sha256:62498f7952b99a3f2c0105f7e1373384ccfbd2f34ec4c16be396a81f21b1b376
+    .agents/skills/nvidia-style-guide/writing-with-ai.md: sha256:91e925176be329b3c73f519a9279ef0959989f6ed475e51ea913cfc881e0b97b
+  content_hash: sha256:b2e5daf352c6aeb9af0a1fd2c0145529fec6dc6175f7d141a8e0e05f6561e603
+- repo_url: github/awesome-copilot
+  name: awesome-copilot
+  host: github.com
+  resolved_commit: 162f673bfd07588d9b5ae48517b5327cbe93dc54
+  resolved_ref: 162f673bfd07588d9b5ae48517b5327cbe93dc54
+  version: unknown
+  virtual_path: skills/microsoft-code-reference
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/microsoft-code-reference
+  - .agents/skills/microsoft-code-reference/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/microsoft-code-reference/SKILL.md: sha256:19f13822dd8674ac0a24787ac15472c9137d0db5b03750ba43ee9dcdac8ddd03
+  content_hash: sha256:2a86c1b1a876f777a8f99e0e27a9b2d5fa360352bd2dd396102e3110212dd296
+- repo_url: github/awesome-copilot
+  name: awesome-copilot
+  host: github.com
+  resolved_commit: 162f673bfd07588d9b5ae48517b5327cbe93dc54
+  resolved_ref: 162f673bfd07588d9b5ae48517b5327cbe93dc54
+  version: unknown
+  virtual_path: skills/microsoft-docs
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/microsoft-docs
+  - .agents/skills/microsoft-docs/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/microsoft-docs/SKILL.md: sha256:2c2e0b361eab0d0f2526cf8c3c5df63b996fcdd4c12ffccdccf08f8f8f1f1f9c
+  content_hash: sha256:e49127ff2162330ac79bfde9e7ed1297df15be9ade09164fdebfe697153fcc36
